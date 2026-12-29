@@ -1,0 +1,272 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #081b29;
+    color: white;
+    transition: 0.3s;
+}
+
+header {
+    background: #05131e;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+}
+
+.logo span, span {
+    color: #00eeff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00eeff;
+}
+
+button {
+    cursor: pointer;
+}
+
+#themeBtn, .menuBtn {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 22px;
+}
+
+.menuBtn {
+    display: none;
+}
+
+.hero {
+    min-height: 90vh;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero-img img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #00eeff;
+    box-shadow: 0 0 30px #00eeff;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #00eeff;
+    color: #081b29;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    border: none;
+    margin: 5px;
+}
+
+.outline {
+    background: transparent;
+    color: #00eeff;
+    border: 2px solid #00eeff;
+}
+
+section {
+    padding: 80px 8%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    line-height: 2;
+    font-size: 18px;
+}
+
+.skills-container {
+    max-width: 700px;
+    margin: auto;
+}
+
+.skill {
+    background: #123449;
+    padding: 18px;
+    margin: 15px 0;
+    border-left: 4px solid #00eeff;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.education-box, .project-card {
+    background: #123449;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 750px;
+    border-radius: 12px;
+    border: 1px solid #00eeff;
+    line-height: 1.8;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    margin: 0;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #123449;
+    color: white;
+    font-size: 16px;
+}
+
+textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+footer {
+    background: #05131e;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+#formMessage {
+    text-align: center;
+    margin-top: 15px;
+}
+
+body.light {
+    background: #f2f6fa;
+    color: #172b3a;
+}
+
+body.light header,
+body.light footer {
+    background: #dce9f2;
+}
+
+body.light nav a,
+body.light .logo,
+body.light #themeBtn {
+    color: #172b3a;
+}
+
+body.light .skill,
+body.light .education-box,
+body.light .project-card {
+    background: #dce9f2;
+}
+
+@media(max-width: 768px) {
+    .menuBtn {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #05131e;
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-img img {
+        width: 220px;
+        height: 220px;
+    }
+}
