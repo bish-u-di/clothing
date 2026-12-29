@@ -4,15 +4,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>My Portfolio | CTEVT IT Student</title>
-    <link rel="stylesheet" href="style.css">
+
+    <!-- Ghibli-inspired font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+<!-- NAVBAR -->
 <header>
-    <nav>
-        <h2 class="logo">My<span>Portfolio.</span></h2>
+    <nav class="navbar">
+
+        <h2 class="logo">My Portfolio <span>🌿</span></h2>
 
         <ul id="navLinks">
             <li><a href="#home">Home</a></li>
@@ -23,118 +37,244 @@
             <li><a href="#contact">Contact</a></li>
         </ul>
 
-        <button id="themeBtn">🌙</button>
-        <button class="menuBtn" id="menuBtn">☰</button>
+        <div class="nav-buttons">
+            <button id="themeBtn">🌙</button>
+            <button id="menuBtn">☰</button>
+        </div>
+
     </nav>
 </header>
 
+<!-- HOME SECTION -->
 <section id="home" class="hero">
-    <div class="hero-text">
-        <h3>Hello, I'm</h3>
-        <h1>Yojana gurung</h1>
+
+    <div class="hero-content">
+
+        <p class="welcome">✨ Welcome to my little world</p>
+
+        <h1>Hello, I'm <span>Your Name</span></h1>
+
         <h2>I'm a <span id="typing"></span></h2>
 
         <p>
-            A passionate CTEVT Information Technology student
-            interested in programming, web development,
-            and modern technologies.
+            I am a passionate CTEVT Information Technology student.
+            I love coding, designing websites, learning new technologies
+            and turning creative ideas into reality.
         </p>
 
-        <a href="#contact" class="btn">Contact Me</a>
-        <a href="cv.pdf" download class="btn outline">Download CV</a>
+        <div class="buttons">
+            <a href="#about" class="btn">Explore More 🌸</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+
     </div>
 
-    <div class="hero-img">
-        <img src="C:\Users\Admin\Pictures\MSI Wallpaper\MSI.png" alt="My Profile">
+    <div class="hero-image">
+        <img src="images/profile.jpg" alt="My profile picture">
+        <div class="floating-text">Dream • Learn • Create 🌱</div>
     </div>
+
 </section>
 
-<section id="about">
-    <h2 class="heading">About <span>Me</span></h2>
+<!-- ABOUT SECTION -->
+<section id="about" class="section">
 
-    <div class="about-content">
-        <p>
-            Hello! My name is Yojana. I am currently studying
-            Diploma in Information Technology under CTEVT, Nepal.
+    <h2 class="section-title">About <span>Me 🌷</span></h2>
 
-            I enjoy learning programming languages, designing
-            websites, solving technical problems, and exploring
-            new technologies.
+    <div class="about-container">
 
-            My goal is to become a skilled IT professional
-            and contribute to the technology industry.
-        </p>
+        <div class="about-image">
+            <img src="images/about.jpg" alt="About me">
+        </div>
+
+        <div class="about-text">
+
+            <h3>My Story ✨</h3>
+
+            <p>
+                Hello! My name is Your Name. I am currently studying
+                Diploma in Information Technology under CTEVT, Nepal.
+            </p>
+
+            <p>
+                I enjoy programming, web development, graphic designing
+                and exploring the world of technology.
+            </p>
+
+            <p>
+                My dream is to become a professional IT developer
+                and create something meaningful for the world.
+            </p>
+
+            <a href="#education" class="btn">My Journey 🌿</a>
+
+        </div>
+
     </div>
+
 </section>
 
-<section id="skills">
-    <h2 class="heading">My <span>Skills</span></h2>
+<!-- SKILLS SECTION -->
+<section id="skills" class="section">
 
-    <div class="skills-container">
-        <div class="skill">HTML <span>90%</span></div>
-        <div class="skill">CSS <span>85%</span></div>
-        <div class="skill">JavaScript <span>70%</span></div>
-        <div class="skill">C Programming <span>75%</span></div>
-        <div class="skill">Python <span>65%</span></div>
-        <div class="skill">Database / SQL <span>70%</span></div>
+    <h2 class="section-title">My Skills 💻</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <i class="fab fa-html5"></i>
+            <h3>HTML</h3>
+            <p>Building website structures.</p>
+        </div>
+
+        <div class="card">
+            <i class="fab fa-css3-alt"></i>
+            <h3>CSS</h3>
+            <p>Creating beautiful designs.</p>
+        </div>
+
+        <div class="card">
+            <i class="fab fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Making websites interactive.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-code"></i>
+            <h3>C Programming</h3>
+            <p>Learning programming logic.</p>
+        </div>
+
+        <div class="card">
+            <i class="fab fa-python"></i>
+            <h3>Python</h3>
+            <p>Exploring programming.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-database"></i>
+            <h3>Database</h3>
+            <p>Working with SQL databases.</p>
+        </div>
+
     </div>
+
 </section>
 
-<section id="education">
-    <h2 class="heading">My <span>Education</span></h2>
+<!-- EDUCATION SECTION -->
+<section id="education" class="section">
 
-    <div class="education-box">
-        <h3>Diploma in Information Technology</h3>
-        <h4>CTEVT, Nepal</h4>
-        <p>Currently Studying</p>
+    <h2 class="section-title">My Education 🎓</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-card">
+            <span>Currently Studying</span>
+            <h3>Diploma in Information Technology</h3>
+            <h4>CTEVT, Nepal</h4>
+            <p>
+                Learning programming, networking, databases,
+                web development and computer technologies.
+            </p>
+        </div>
+
+        <div class="timeline-card">
+            <span>Completed</span>
+            <h3>Secondary Education</h3>
+            <h4>Your School Name</h4>
+            <p>My educational journey and foundation.</p>
+        </div>
+
     </div>
 
-    <div class="education-box">
-        <h3>Secondary Education</h3>
-        <h4>Your School Name</h4>
-        <p>Completed</p>
-    </div>
 </section>
 
-<section id="projects">
-    <h2 class="heading">My <span>Projects</span></h2>
+<!-- PROJECT SECTION -->
+<section id="projects" class="section">
 
-    <div class="project-container">
+    <h2 class="section-title">My Projects 🚀</h2>
+
+    <div class="card-container">
+
         <div class="project-card">
-            <h3>Personal Portfolio</h3>
-            <p>A responsive personal portfolio using HTML, CSS and JavaScript.</p>
+            <img src="images/project1.jpg" alt="Portfolio project">
+
+            <div class="project-info">
+                <h3>Personal Portfolio</h3>
+                <p>A responsive website using HTML, CSS and JavaScript.</p>
+                <a href="#">View Project →</a>
+            </div>
         </div>
 
         <div class="project-card">
-            <h3>Student Management System</h3>
-            <p>A project for managing student information and records.</p>
+            <img src="images/project2.jpg" alt="Student management">
+
+            <div class="project-info">
+                <h3>Student Management</h3>
+                <p>A project for managing student information.</p>
+                <a href="#">View Project →</a>
+            </div>
         </div>
 
         <div class="project-card">
-            <h3>Calculator</h3>
-            <p>A simple calculator developed using JavaScript.</p>
+            <img src="images/project3.jpg" alt="Calculator">
+
+            <div class="project-info">
+                <h3>Calculator</h3>
+                <p>A simple calculator created using JavaScript.</p>
+                <a href="#">View Project →</a>
+            </div>
         </div>
+
     </div>
+
 </section>
 
-<section id="contact">
-    <h2 class="heading">Contact <span>Me</span></h2>
+<!-- CONTACT SECTION -->
+<section id="contact" class="section">
+
+    <h2 class="section-title">Let's Connect 💌</h2>
+
+    <p class="contact-text">
+        Have an idea or want to work together?
+        Feel free to send me a message!
+    </p>
 
     <form id="contactForm">
-        <input type="text" id="name" placeholder="Your Name" required>
-        <input type="email" id="email" placeholder="Your Email" required>
-        <textarea id="message" placeholder="Your Message" required></textarea>
-        <button type="submit" class="btn">Send Message</button>
+
+        <input type="text" id="name"
+        placeholder="Your Name" required>
+
+        <input type="email" id="email"
+        placeholder="Your Email" required>
+
+        <textarea id="message"
+        placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message 🌸
+        </button>
+
     </form>
 
     <p id="formMessage"></p>
+
 </section>
 
+<!-- FOOTER -->
 <footer>
-    <p>© 2026 Kisan polytechnic instutude | CTEVT Information Technology Student</p>
-    <p>Designed with ❤️ using HTML, CSS & JavaScript</p>
+    <h3>Made with 💚 and a little magic</h3>
+    <p>© 2026 Your Name | CTEVT Information Technology Student</p>
+    <p>Keep Learning • Keep Growing 🌿</p>
 </footer>
 
 <script src="script.js"></script>
+
 </body>
 </html>
