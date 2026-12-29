@@ -4,63 +4,16 @@
     padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
-     font-family: 'Klee One', cursive;
+     font-family: 'Klee One', cursive !important;
 }
-
 
 
 body {
-    background: #f5f1df;
-    color: #405044;
+    font-weight: 400;
 }
 
-header {
-    background: #dce8cf;
-}
-
-nav a {
-    color: #405044;
-    font-weight: 600;
-}
-
-.logo span {
-    color: #8cae83;
-}
-
-.btn {
-    background: #8cae83;
-    color: white;
-    border-radius: 30px;
-}
-
-.hero {
-    background: linear-gradient(
-        135deg,
-        #f5f1df,
-        #dce8cf
-    );
-}
-
-.hero-img img {
-    border: 5px solid #a9c69a;
-    box-shadow: 0 0 25px #c4d9b7;
-}
-
-.project-card,
-.education-box,
-.skill {
-    background: #e4ead9;
-    border: 1px solid #b7cba8;
-    border-radius: 20px;
-}
-
-.heading span {
-    color: #8cae83;
-}
-
-footer {
-    background: #dce8cf;
-    color: #405044;
+h1, h2, h3, h4, p, a, button, input, textarea {
+    font-family: 'Klee One', cursive !important;
 }
 
 body {
